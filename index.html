@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="count">count:0</h1>
+    <button onclick="increase()">Increment</button>
+    <button onclick="decrease()">Decrement</button>
+    <button onclick="Refresh()">Refresdh</button>
+    
+    <script>
+        let count = 0
+        function increase(){
+            count++
+            document.getElementById('count').innerText = "count:" + count
+            console.log(count);
+        }
+        function decrease(){
+            count--
+            document.getElementById('count').innerText = "count:" + count
+            console.log(count);
+        }
+        function Refresh(){
+            count = 0
+            document.getElementById('count').innerText = "count:" + count
+            console.log(count);
+        }
+    </script>
+</body>
+</html>
